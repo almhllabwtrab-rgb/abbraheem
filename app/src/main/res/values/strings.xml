@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الميزان - إدارة مكاتب المحاماة</string>
+    <string name="alarm_channel_name">تنبيهات الجلسات القضائية</string>
+    <string name="alarm_channel_desc">تنبيهات منبه كاملة الشاشة قبل موعد الجلسات</string>
+</resources>
