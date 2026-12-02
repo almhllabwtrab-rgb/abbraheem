@@ -1,0 +1,2 @@
+-keep class com.lawfirm.manager.data.entity.** { *; }
+-keep class com.lawfirm.manager.data.dao.** { *; }
